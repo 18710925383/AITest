@@ -1,0 +1,11 @@
+[
+    {"question":"我是胡涛,我是软件工程专业的学生","expect":"胡涛"},
+    {"question":"我叫什么","expect":"胡涛"},
+    {"question":"我是什么专业的","expect":"软件工程"},
+    {"question":"11*11等于几","expect":"121"},
+    {"question":"20乘以20等于多少","expect":"400"},
+    {"question":"1+2+3+4等于几","expect":"10"},
+    {"question":"什么是软件测试","expect":"缺陷"},
+    {"question":"接口测试是做什么的","expect":"接口"},
+    {"question":"会自动化测试和postman,apifox,jair,还会用jmeter做一点接口测试,现在好找工作吗?","expect":"应届"}
+]
